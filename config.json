@@ -2,10 +2,15 @@
   "target_url": "http://117.72.68.25:9230/latest.txt",
   "update_interval": 10,
   "max_keep_files": 50,
-  "http_port": 8080,
+  "http_port": 8000,
+  "external_port": 8001,
   "output_dir": "m3u_files",
   "current_m3u": "current.m3u",
   "auto_update": false,
   "enable_http_server": true,
-  "log_level": "INFO"
+  "log_level": "INFO",
+  "timeout": 15,
+  "log_dir": "logs",
+  "log_file": "iptv-updater.log",
+  "host_ip": "localhost"
 }
