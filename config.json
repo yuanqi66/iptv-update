@@ -1,0 +1,11 @@
+{
+  "target_url": "http://117.72.68.25:9230/latest.txt",
+  "update_interval": 10,
+  "max_keep_files": 50,
+  "http_port": 8080,
+  "output_dir": "m3u_files",
+  "current_m3u": "current.m3u",
+  "auto_update": false,
+  "enable_http_server": true,
+  "log_level": "INFO"
+}
